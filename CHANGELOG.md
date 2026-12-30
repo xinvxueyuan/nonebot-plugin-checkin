@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.1] - 2026-12-30
+
+### Changed
+
+- **sdist 改用 POSIX pax tar 格式**：`[build-system]` 由 `uv_build>=0.11.8,<0.13` 升到 `uv_build>=0.14.0,<0.15`（uv 0.13+ 的 tar-codec 写 pax tar 头，PyPI 已弃用 GNU tar 头）。
+
 ## [0.2.0] - 2026-11-19
 
 ### Added
